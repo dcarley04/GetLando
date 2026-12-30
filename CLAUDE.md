@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-GetLando — a Formula 1 reskin of GetKRCS, itself a reskin of [GetPVI](https://github.com/getpvi/GetPVI), a [2048](http://gabrielecirulli.github.io/2048/) clone. Plain static site, no build tooling, no package manager, no test suite. Live at https://dcarley04.github.io/GetLando/, served directly from `master` via GitHub Pages.
+GetLando — a Formula 1 reskin of GetKRCS, itself a reskin of [GetPVI](https://github.com/getpvi/GetPVI), a [2048](http://gabrielecirulli.github.io/2048/) clone. Plain static site, no build tooling, no package manager, no test suite. Live at https://dcarley04.github.io/GetLando/, served directly from `main` via GitHub Pages.
 
 ## Commands
 
